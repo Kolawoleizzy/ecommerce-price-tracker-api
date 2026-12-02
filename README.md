@@ -12,7 +12,7 @@ An automated backend service built with **FastAPI**, **BeautifulSoup4**, **SQLAl
 
 1. **Clone & Create Virtual Environment**
    ```bash
-   git clone https://github.com/Kolawoleizzy/ecommerce-price-tracker-api.git
+   git clone [https://github.com/Kolawoleizzy/ecommerce-price-tracker-api.git](https://github.com/Kolawoleizzy/ecommerce-price-tracker-api.git)
    cd ecommerce-price-tracker-api
    python -m venv venv
    venv\Scripts\activate  # On Windows
